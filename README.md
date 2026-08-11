@@ -4,13 +4,13 @@ A modern, interactive React-based employee management application that enables c
 
 ---
 
-## 🔗 Live Demo
+## Live Demo
 
 **[View Live Demo on GitHub Pages](https://nazarsynchyna.github.io/employees-app/)**
 
 ---
 
-## ✨ Key Features
+## Key Features
 
 - **Employee Management** – Add, view, and delete employee records with ease
 - **Search Functionality** – Quickly search employees by name in real-time
@@ -23,7 +23,7 @@ A modern, interactive React-based employee management application that enables c
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 | Technology | Purpose |
 |---|---|
@@ -37,7 +37,7 @@ A modern, interactive React-based employee management application that enables c
 
 ---
 
-## 🚀 Local Setup & Getting Started
+## Local Setup & Getting Started
 
 ### Prerequisites
 - **Node.js** (v16 or higher)
@@ -78,7 +78,7 @@ npm run preview
 
 ---
 
-## 📤 Deployment with gh-pages
+## Deployment with gh-pages
 
 The project is configured to deploy automatically to GitHub Pages using the `gh-pages` package.
 
@@ -113,7 +113,7 @@ The `package.json` includes a `predeploy` script that automatically runs the bui
 
 ---
 
-## 📦 Available Scripts
+## Available Scripts
 
 | Command | Description |
 |---|---|
@@ -125,7 +125,7 @@ The `package.json` includes a `predeploy` script that automatically runs the bui
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 employees-app/
@@ -148,7 +148,7 @@ employees-app/
 
 ---
 
-## 🎨 Component Architecture
+## Component Architecture
 
 The application follows a component-based architecture with the following hierarchy:
 
@@ -162,7 +162,7 @@ The application follows a component-based architecture with the following hierar
 
 ---
 
-## 🔧 Configuration
+## Configuration
 
 ### Vite Configuration
 The `vite.config.js` is configured with:
@@ -176,20 +176,20 @@ The `vite.config.js` is configured with:
 
 ---
 
-## 📝 License
+## License
 
 This project is open source and available for personal and commercial use.
 
 ---
 
-## 👤 Author
+## Author
 
 **Nazar Synchyna**  
 [GitHub Profile](https://github.com/nazarSynchyna)
 
 ---
 
-## 💡 Tips & Best Practices
+## Tips & Best Practices
 
 - **Development:** Use `npm run dev` for local development with hot reload
 - **Before Deploying:** Always run `npm run lint` to check code quality
