@@ -18,7 +18,7 @@ https://nazarsynchyna.github.io/employees-app/
 
 - Language: JavaScript
 - Framework / build: React (v19) + Vite
-- Notable libraries (from package.json):
+- Notable libraries:
   - react ^19.2.8
   - react-dom ^19.2.8
   - vite ^8.2.0
@@ -68,7 +68,7 @@ How it fits together:
 
 ---
 
-## Features & functionality (verified)
+## Features & functionality
 
 The repository implements the following features, confirmed in the source code (notably src/components/app/App.jsx and associated components):
 
@@ -104,7 +104,7 @@ npm run dev
 # opens dev server (default at http://localhost:5173)
 ```
 
-Available npm scripts (from package.json):
+Available npm scripts:
 - npm run dev     — start Vite dev server
 - npm run build   — build production assets (output: dist/)
 - npm run preview — preview the production build locally
@@ -149,7 +149,7 @@ Notes:
 
 ---
 
-## How to run (quick)
+## How to run
 
 1. Clone the repo
    git clone https://github.com/nazarSynchyna/employees-app.git
@@ -164,9 +164,3 @@ Notes:
 ## Author
 
 **Nazar Synchyna** — https://github.com/nazarSynchyna
-
----
-
-If you want, I can also:
-- Add a `homepage` entry to package.json and update any deployment docs.
-- Create a more detailed mapping of features to component files and line ranges.
